@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roller Coaster — Function Models (Article)</title>
+  <style>
+    :root{--max-width:900px;--accent:#0b63d6;--muted:#555;}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6;color:#111;background:#fbfbfd;padding:24px;}
+    .container{max-width:var(--max-width);margin:0 auto;background:white;padding:28px;border-radius:12px;box-shadow:0 6px 30px rgba(20,30,50,0.08);}
+    header{border-bottom:1px solid #eee;padding-bottom:18px;margin-bottom:20px;}
+    h1{font-size:28px;margin:0 0 6px;color:#0b3f91;}
+    p.lead{color:var(--muted);margin-top:0;}
+    .meta{font-size:13px;color:#7a7a7a;margin-top:6px;}
+    figure{margin:18px 0;}
+    img.preview{width:100%;border-radius:8px;display:block;box-shadow:0 8px 30px rgba(10,20,40,0.06);}
+    section.function{margin-top:26px;padding-top:18px;border-top:1px solid #f0f0f5;}
+    h2{font-size:20px;margin:0 0 6px;color:var(--accent);}
+    .equation{background:#f7f9ff;border-left:4px solid var(--accent);padding:12px;border-radius:6px;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;}
+    .desmos-help{font-size:13px;color:#666;margin-top:8px;}
+    .placeholders{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;}
+    textarea{width:100%;min-height:120px;padding:10px;border-radius:8px;border:1px solid #e6e9ef;font-family:inherit;}
+    footer{margin-top:28px;border-top:1px dashed #eee;padding-top:14px;color:#666;font-size:14px;}
+    .small{font-size:13px;color:#777}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Modeling the Roller Coaster: Functions & Transformations</h1>
+      <p class="lead">Function of polynomial in Desmos</p>
+      <div class="meta">Student: <strong>Samuel Harlin</strong> · Course: MHF4U · Project: Functions in the Real World</div>
+    </header>
+
+    <figure>
+      <img class="preview" src=https:"https://www.desmos.com/calculator/jizhuoux8q">
+      <figcaption class="small">Pin the image in Desmos using anchors x(-7,7) and y(-4,4).</figcaption>
+    </figure>
+
+    <section class="function">
+      <h2>Polynomial</h2>
+      <div class="equation">
+        <strong> L(x)=-\left(1.5x-3\right)^{2}+3.3 \quad \text{for} \quad \{-7\le x\le4\} </strong><br>
+        <br>
+      </div>
+
+      <div class="placeholders">
+        <div>
+          <label><strong>Transformations Paragraph</strong></label>
+          <textarea placeholder="Long rail with asymptote as 0, vertical of reflection across x axis, horizontal compression by 1.5, 
+            with vertical translation of 3.3 upward, and horizontal translation of 2 to the right "></textarea>
+        </div>
+        <div>
+          <label><strong>Domain & Range Paragraph</strong></label>
+          <textarea placeholder="{-7\e x\le4} domain with range {YER|}"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <section class="function">
+      <h2>Linear Function</h2>
+      <div class="equation"><strong>R(x)=-0.5x-3.2\left\{-7\le x\le2\right\}</strong></div>
+      <div class="placeholders">
+        <textarea placeholder="Asymptote of 0, vertical compression of 0.5, vertical of reflection across x axis,
+          vertical translation of 3.2 downward"></textarea>
+        <textarea placeholder="">{-7\le x\le2\right\} domain</textarea>
+      </div>
+    </section>
+
+    <section class="function">
+      <h2>Sinusoidal</h2>
+      <div class="equation"><strong>Y\left(x\right)=\ -\left(2\sin x\right)-4.2\left\{-7\le x\le-6\right\}</strong></div>
+      <div class="placeholders">
+        <textarea placeholder="Asymptote of 0, vertical stretch of 2, vertical of reflection across x axis,
+           vertical translation of 4.2 downward"></textarea>
+        <textarea placeholder=">{-7\le x\le-6\right\} domain and with [-6.2, 4\sqrt{3.2} - 6.2] range"</textarea>
+      </div>
+    </section>
+
+    <section class="function">
+      <h2>Exponential</h2>
+      <div class="equation"><strong>V\left(x\right)=-4^{\left(3-\left(x+1\right)\right)}+0.65\left\{2.9\le x\le4\right\}.</strong></div>
+      <div class="placeholders">
+        <textarea placeholder="Asymptote y = 0.65 up, horizontal reflection across y axis, vertical of reflection across x axis,
+          horizontal translation 2 unit to the right, vertical translation  0.65 unit upward"></textarea>
+        <textarea placeholder="{2.9\le x\le4\right\} domain with [0.3618, 0.5875] range"></textarea>
+      </div>
+    </section>
+
+    <section class="function">
+      <h2>Trigonometric Function</h2>
+      <div class="equation"><strong>G\left(x\right)=3\tan x-1\left\{2\le x\le3\right\}</strong></div>
+      <div class="placeholders">
+        <textarea placeholder="Asymptote = 0, vertical stretch of factor 3, and vertical shift 1 downward"></textarea>
+        <textarea placeholder="{2\le x\le3\right\} domain with [-7.555, -1.4275] range"></textarea>
+      </div>
+    </section>
+
+    <section class="function">
+      <h2>Log Function</h2>
+      <div class="equation"><strong>H\left(x\right)=0.16\cdot\frac{x}{3\log\left(2x-2.\right)}+2.3\left\{1\le x\le1.5\right\}</strong></div>
+      <div class="placeholders">
+        <textarea placeholder="Vertical asymptote of x = 1.5, "></textarea>
+        <textarea placeholder="{1\le x\le1.5\right\} domain and {(-\infty, 2.3)} range"></textarea>
+      </div>
+    </section>
+
+    <section class="function">
+      <h2>Function </h2>
+      <div class="equation"><strong>Q\left(x\right)=\ 4\left(\sqrt{x}-1\right)-2.2\left\{0\le x\le3.2\right\}</strong></div>
+      <div class="placeholders">
+        <textarea placeholder="Asymptote of 0, vertical stretch of factor 4, and vertical shift of 6.2 downward"></textarea>
+        <textarea placeholder="Domain {0\le x\le3.2\right\} & Range {[-6.2, 4\sqrt{3.2} - 6.2]}"></textarea>
+      </div>
+    </section>
+
+    <section class="function">
+      <h2>Quartic Polynomial</h2>
+      <div class="equation"><strong>P\left(x\right)\ =\ -x\left(0.09x\right)^{3}-1.11\left\{-7\le x\le7\right\}</strong></div>
+      <div class="placeholders">
+        <textarea placeholder="no asymptote, vertical compression 0.09^{3}, vertical of reflection across x axis, vertical translation of 1.11 downward "></textarea>
+        <textarea placeholder="Domain {-7\le x\le7\right\} & Range {[-2.860329, -1.11]}"></textarea>
+      </div>
+    </section>
+
+    <section class="function">
+      <h2>Cubic Polynomial</h2>
+      <div class="equation"><strong>W\left(x\right)=\ -x\left(\frac{x}{3}-1.2\right)^{2}+1\left\{3\le x\le7\right\}</strong></div>
+      <div class="placeholders">
+        <textarea placeholder="no asymptote, vertical reflection on x axis, vertical translation on 1 unit upward "></textarea>
+        <textarea placeholder="Domain {2}+1\left\{3\le x\le7\right\} & Range {\left[-7 \left(\frac{7}{3}-1.2\right)^{2}+1, 1\right]} "></textarea>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small">....tired maybe but idk ig</div>
+    </footer>
+
+  </div>
+</body>
+</html>
