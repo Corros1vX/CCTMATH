@@ -1,2 +1,0 @@
-# CCTMATH
-CCT MATH
