@@ -33,7 +33,13 @@
     </header>
 
     <figure>
-      <iframe src="https://www.desmos.com/calculator/qiiktbyjpv" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+      <iframe 
+  src="https://www.desmos.com/calculator/qiiktbyjpv?embed" 
+  width="600" 
+  height="400" 
+  style="border: 1px solid #ccc" 
+  frameborder="0">
+</iframe>
       <figcaption class="small">Pin the image in Desmos using anchors x(-7,7) and y(-4,4).</figcaption>
     </figure>
 
@@ -59,76 +65,110 @@
 
     <section class="function">
       <h2>Linear Function</h2>
-      <div class="equation"><strong>R(x)=-0.5x-3.2\left\{-7\le x\le2\right\}</strong></div>
+      <div class="equation"><strong><p>
+  $$R(x) = -0.5x - 3.2 \quad \text{for } -7 \le x \le 2$$
+</p></strong></div>
       <div class="placeholders">
         <textarea placeholder="Asymptote of 0, vertical compression of 0.5, vertical of reflection across x axis,
           vertical translation of 3.2 downward"></textarea>
-        <textarea placeholder="">{-7\le x\le2\right\} domain</textarea>
+        <textarea placeholder="">[-7, 2] domain</textarea>
       </div>
     </section>
 
     <section class="function">
       <h2>Sinusoidal</h2>
-      <div class="equation"><strong>Y\left(x\right)=\ -\left(2\sin x\right)-4.2\left\{-7\le x\le-6\right\}</strong></div>
+      <div class="equation"><strong><p>
+  $$Y(x) = -2\sin x - 4.2 \quad \text{for } -7 \le x \le -6$$
+</p></strong></div>
       <div class="placeholders">
         <textarea placeholder="Asymptote of 0, vertical stretch of 2, vertical of reflection across x axis,
            vertical translation of 4.2 downward"></textarea>
-        <textarea placeholder=">{-7\le x\le-6\right\} domain and with [-6.2, 4\sqrt{3.2} - 6.2] range"</textarea>
+        <textarea placeholder=>"<p>
+  $$\text{Domain: } -7 \le x \le -6$$
+</p> and <p>
+  $$\text{Range: } [-6.2, 4\sqrt{3.2} - 6.2]$$
+</p>"</textarea>
       </div>
     </section>
 
     <section class="function">
       <h2>Exponential</h2>
-      <div class="equation"><strong>V\left(x\right)=-4^{\left(3-\left(x+1\right)\right)}+0.65\left\{2.9\le x\le4\right\}.</strong></div>
+      <div class="equation"><strong><p>
+  $$V(x) = -4^{(2-x)} + 0.65 \quad \text{for } 2.9 \le x \le 4$$
+</p></strong></div>
       <div class="placeholders">
         <textarea placeholder="Asymptote y = 0.65 up, horizontal reflection across y axis, vertical of reflection across x axis,
           horizontal translation 2 unit to the right, vertical translation  0.65 unit upward"></textarea>
-        <textarea placeholder="{2.9\le x\le4\right\} domain with [0.3618, 0.5875] range"></textarea>
+        <textarea placeholder="<p>
+  $$2.9 \le x \le 4$$
+</p> domain with [0.3618, 0.5875] range"></textarea>
       </div>
     </section>
 
     <section class="function">
       <h2>Trigonometric Function</h2>
-      <div class="equation"><strong>G\left(x\right)=3\tan x-1\left\{2\le x\le3\right\}</strong></div>
+      <div class="equation"><strong><p>
+  $$G(x) = 3\tan x - 1 \quad \text{for } 2 \le x \le 3$$
+</p></strong></div>
       <div class="placeholders">
         <textarea placeholder="Asymptote = 0, vertical stretch of factor 3, and vertical shift 1 downward"></textarea>
-        <textarea placeholder="{2\le x\le3\right\} domain with [-7.555, -1.4275] range"></textarea>
+        <textarea placeholder="<p>
+  $$2 \le x \le 3$$
+</p> domain with [-7.555, -1.4275] range"></textarea>
       </div>
     </section>
 
     <section class="function">
       <h2>Log Function</h2>
-      <div class="equation"><strong>H\left(x\right)=0.16\cdot\frac{x}{3\log\left(2x-2.\right)}+2.3\left\{1\le x\le1.5\right\}</strong></div>
+      <div class="equation"><strong><p>
+  $$H(x) = 0.16 \cdot \frac{x}{3\log(2x-2)} + 2.3 \quad \text{for } 1 \le x \le 1.5$$
+</p></strong></div>
       <div class="placeholders">
         <textarea placeholder="Vertical asymptote of x = 1.5, "></textarea>
-        <textarea placeholder="{1\le x\le1.5\right\} domain and {(-\infty, 2.3)} range"></textarea>
+        <textarea placeholder="<p>
+  $$1 \le x \le 1.5$$
+</p> domain and {(-\infty, 2.3)} range"></textarea>
       </div>
     </section>
 
     <section class="function">
       <h2>Function </h2>
-      <div class="equation"><strong>Q\left(x\right)=\ 4\left(\sqrt{x}-1\right)-2.2\left\{0\le x\le3.2\right\}</strong></div>
+      <div class="equation"><strong><p>
+  $$Q(x) = 4(\sqrt{x} - 1) - 2.2 \quad \text{for } 0 \le x \le 3.2$$
+</p></strong></div>
       <div class="placeholders">
         <textarea placeholder="Asymptote of 0, vertical stretch of factor 4, and vertical shift of 6.2 downward"></textarea>
-        <textarea placeholder="Domain {0\le x\le3.2\right\} & Range {[-6.2, 4\sqrt{3.2} - 6.2]}"></textarea>
+        <textarea placeholder="Domain <p>
+  $$0 \le x \le 3.2$$
+</p> & Range {[-6.2, 4\sqrt{3.2} - 6.2]}"></textarea>
       </div>
     </section>
 
     <section class="function">
       <h2>Quartic Polynomial</h2>
-      <div class="equation"><strong>P\left(x\right)\ =\ -x\left(0.09x\right)^{3}-1.11\left\{-7\le x\le7\right\}</strong></div>
+      <div class="equation"><strong><p>
+  $$P(x) = -0.000729x^4 - 1.11 \quad \text{for } -7 \le x \le 7$$
+</p></strong></div>
       <div class="placeholders">
         <textarea placeholder="no asymptote, vertical compression 0.09^{3}, vertical of reflection across x axis, vertical translation of 1.11 downward "></textarea>
-        <textarea placeholder="Domain {-7\le x\le7\right\} & Range {[-2.860329, -1.11]}"></textarea>
+        <textarea placeholder="Domain <p>
+  $$-7 \le x \le 7$$
+</p> & Range {[-2.860329, -1.11]}"></textarea>
       </div>
     </section>
 
     <section class="function">
       <h2>Cubic Polynomial</h2>
-      <div class="equation"><strong>W\left(x\right)=\ -x\left(\frac{x}{3}-1.2\right)^{2}+1\left\{3\le x\le7\right\}</strong></div>
+      <div class="equation"><strong><p>
+  $$W(x) = -x\left(\frac{x}{3}-1.2\right)^{2}+1 \quad \text{for } 3 \le x \le 7$$
+</p></strong></div>
       <div class="placeholders">
         <textarea placeholder="no asymptote, vertical reflection on x axis, vertical translation on 1 unit upward "></textarea>
-        <textarea placeholder="Domain {2}+1\left\{3\le x\le7\right\} & Range {\left[-7 \left(\frac{7}{3}-1.2\right)^{2}+1, 1\right]} "></textarea>
+        <textarea placeholder="Domain <p>
+  $$3 \le x \le 7$$
+</p> & Range <p>
+  $$\text{Range: } \left[-7 \left(\frac{7}{3}-1.2\right)^{2}+1, 1\right]$$
+</p> "></textarea>
       </div>
     </section>
 
